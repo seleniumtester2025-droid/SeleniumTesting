@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: seleniumDemo.TestClass
 -------------------------------------------------------------------------------
-Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.490 s -- in seleniumDemo.TestClass
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.551 s -- in seleniumDemo.TestClass
