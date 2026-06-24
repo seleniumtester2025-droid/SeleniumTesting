@@ -5,7 +5,7 @@ import org.openqa.selenium.WebDriver;
 
 public class HomePage {
  
-	By signInLink = By.linkText("Sign in");
+	By icon = By.id("prof_icon");
 	
 	public WebDriver driver;
 	
@@ -15,7 +15,7 @@ public class HomePage {
 	
 	
 	public void clickSignInLink() {
-		driver.findElement(signInLink).click();
+		driver.findElement(icon).click();
 		
 	}
 	
